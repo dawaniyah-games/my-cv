@@ -10,19 +10,19 @@ Welcome to my CV repository. This repository contains my professional experience
 
 ## About Me
 
-I am a **Senior Unity Developer** and **Game Development Expert** with over 12 years of experience in AR/VR and game development. I have proven expertise in **Unity3D**, **C#**, and creating polished front-end features. I have contributed to projects such as **XCOM Legends** and **STÆDIUM**, with a strong focus on collaboration with backend teams and optimizing workflows.
+I am a **Software Engineer** at **Electronic Arts (EA SPORTS)** in Vancouver and the founder of **[Dawaniyah Games](https://www.dawaniyahgames.com)**, with 14+ years of experience in game development, web, and AR/VR. I have proven expertise in **Unity3D**, **C#**, WebGL, and polished front-end features, and have contributed to projects such as **EASports.com**, **XCOM Legends**, and **STÆDIUM**.
 
 ## Contact Information
 
 - **Email**: [eng.moghazy@gmail.com](mailto:eng.moghazy@gmail.com)
-- **Phone**: +49 (0) 15229018095
-- **Location**: Köln/Bonn, Germany
+- **Location**: Vancouver, Canada
 - **LinkedIn**: [Profile](https://www.linkedin.com/in/mohamed-moghazi-9a729554/)
 - **Portfolio**: [Website](https://dawaniyah-games.github.io/my-cv/)
+- **Studio**: [Dawaniyah Games](https://www.dawaniyahgames.com)
 
 ## Professional Summary
 
-Experienced **Software Engineer** with 12+ years in **AR/VR** and **Game Development**. Proven expertise in **Unity3D**, **C#**, and creating polished front-end features. Contributed successfully to projects like **XCOM Legends** and **STÆDIUM**. A strong collaborator with backend teams and an advocate for optimized workflows.
+Experienced **Software Engineer** with 14+ years in **Game Development**, **Web**, and **AR/VR**. Proven expertise in **Unity3D**, **C#**, and creating polished front-end features. Contributed successfully to projects like **XCOM Legends** and **STÆDIUM**. A strong collaborator with backend teams and an advocate for optimized workflows.
 
 ## Skills
 
@@ -33,8 +33,19 @@ Experienced **Software Engineer** with 12+ years in **AR/VR** and **Game Develop
 
 ## Work Experience
 
+### Software Engineer, Electronic Arts (EA SPORTS)
+**Vancouver, Canada | Aug 2026 - Present (Contract)**
+- Work on the **EASports.com** web platform.
+- Built data visualizations for EA SPORTS data, including Tricap and live sports stats.
+- Developed gamification features for WebGL and the web platform.
+
+### Founder, [Dawaniyah Games](https://www.dawaniyahgames.com)
+**Jul 2025 - Present**
+- Founded a game studio building mobile, PC and multiplayer games in Unity and C# for players in the Gulf region.
+- Built a reusable Unity UI framework, with a free tutorial series.
+
 ### Senior Software Engineer (Unity3D), Freeletics
-**Munich, Germany | 2022 - 2023**
+**Munich, Germany | Aug 2022 - Jul 2024**
 - Contributed to the **STÆDIUM** platform, focusing on enhancing user experience and integrating new features.
 - Collaborated with cross-functional teams to deliver high-quality, scalable solutions.
 - Optimized performance, reducing loading times by 20%.
@@ -64,6 +75,6 @@ Experienced **Software Engineer** with 12+ years in **AR/VR** and **Game Develop
 
 ## Keywords
 
-Unity3D, AR/VR, C#, Game Development, Agile, Front-End Development, Multiplayer Systems, Git, Jenkins, Design Patterns, OOP, SOLID Principles, Data Structures, Algorithms
+Unity3D, AR/VR, C#, WebGL, Data Visualization, Gamification, Game Development, Agile, Front-End Development, Multiplayer Systems, Git, Jenkins, Design Patterns, OOP, SOLID Principles, Data Structures, Algorithms
 
 Thank you for visiting my CV repository. I look forward to connecting with you!

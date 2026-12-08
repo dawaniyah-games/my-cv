@@ -2,11 +2,31 @@ import React from 'react';
 
 const workExperience = [
     {
-        year: "2024 - Present",
+        year: "2026 - Present",
+        title: <><a href="https://www.ea.com/ea-sports" target="_blank" rel="noopener noreferrer">Electronic Arts</a> - Software Engineer</>,
+        location: "Vancouver - Contract",
+        details: [
+            <>Software Engineer on the EA SPORTS team, working on the <a href="https://www.ea.com/ea-sports" target="_blank" rel="noopener noreferrer">EASports.com</a> web platform.</>,
+            "Built data visualizations for EA SPORTS data, including Tricap and live sports stats.",
+            "Developed gamification features for WebGL and the web platform.",
+        ],
+    },
+    {
+        year: "2025 - Present",
+        title: <><a href="https://www.dawaniyahgames.com" target="_blank" rel="noopener noreferrer">Dawaniyah Games</a> - Founder</>,
+        location: "Game Studio - Founder",
+        details: [
+            "Founded a game studio building mobile, PC and multiplayer games in Unity and C# for players in the Gulf region.",
+            "Built a reusable Unity UI framework and publish a free tutorial series on it.",
+            <>Website: <a href="https://www.dawaniyahgames.com" target="_blank" rel="noopener noreferrer">dawaniyahgames.com</a></>,
+        ],
+    },
+    {
+        year: "2024 - 2025",
         title: "Freelance - Software Engineer",
         location: "Remote",
         details: [
-            "Collaborated with clients to deliver high-quality, scalable projects."
+            "Built multiplayer social games, including Ludo, 8 Ball Pool and Jackaroo, with real-time gameplay and client-server networking."
         ],
     },
     {
@@ -38,13 +58,13 @@ const workExperience = [
         ],
     },
     {
-        year: "2018 - 2020",
+        year: "2017 - 2026",
         title: (
             <>
                 <a href="https://www.wallary.app/en" target="_blank" rel="noopener noreferrer">Wallary GmbH</a> - Co Founder & Software Engineer
             </>
         ),
-        location: "Munich - Fulltime",
+        location: "Munich",
         details: [
             <>
                 Co-founded Wallary GmbH and played a key role in developing the <a href="https://apps.apple.com/us/app/wallary-test-pictures-with-ar/id1385471006?mt=8" target="_blank" rel="noopener noreferrer">Wallary app</a>, an AR-powered solution for visualizing photos and artwork on walls.

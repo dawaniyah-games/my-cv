@@ -1,5 +1,5 @@
-import React from "react";
-import { FaLinkedin, FaGithub } from "react-icons/fa";
+import { motion } from "framer-motion";
+import { FaLinkedin, FaGithub, FaGamepad } from "react-icons/fa";
 import styles from "./ProfileCard.module.css";
 import profile_img from "../assets/profile_img.png";
 import TypingAnimation from "./TypingAnimation";
@@ -10,10 +10,14 @@ const ProfileCard = () =>
         <div className={styles.container} >
             <div className={styles.background} >
                 < div className={styles.profileCard} >
-                    <img
+                    <motion.img
                         src={profile_img}
                         alt="Mohamed Moghazi"
                         className={styles.profileImage}
+                        initial={{ opacity: 0, scale: 0.85, rotate: -4 }}
+                        animate={{ opacity: 1, scale: 1, rotate: 0 }}
+                        transition={{ type: "spring", stiffness: 120, damping: 14 }}
+                        whileHover={{ scale: 1.04 }}
                     />
 
                     <div className={styles.profileDetails}>
@@ -34,6 +38,9 @@ const ProfileCard = () =>
                             </a>
                             <a href="https://github.com/dawaniyah-games" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
                                 <FaGithub className={styles.icon} /> GitHub
+                            </a>
+                            <a href="https://www.dawaniyahgames.com" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
+                                <FaGamepad className={styles.icon} /> Dawaniyah Games
                             </a>
                         </div>
                         <p className={styles.codeTag}>

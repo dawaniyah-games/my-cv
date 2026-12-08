@@ -1,5 +1,4 @@
-import React, { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import curvedImageSrc from "../assets/HeroImage.jpg";
 import styles from "./HeroImageSVG.module.css";
 import CodeBackground from "./CodeBackground";
@@ -37,12 +36,16 @@ const HeroImageSVG = () =>
                 </defs>
             </svg>
 
-            <div className={styles.heroImageContainer}>
-                <img src={curvedImageSrc} alt="Curved Image" className={styles.hero_image} style={{ clipPath: "url(#clip)" }} />
+            <motion.div
+                className={styles.heroImageContainer}
+                animate={{ y: [0, -12, 0] }}
+                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+            >
+                <img src={curvedImageSrc} alt="Mohamed Moghazi" className={styles.hero_image} style={{ clipPath: "url(#clip)" }} />
 
                 <CodeBackground className={styles.Codebackground} position="bottom-left" />
                 <CodeBackground className={styles.Codebackground} position="top-right" />
-            </div>
+            </motion.div>
 
         </div>
     );

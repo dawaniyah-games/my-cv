@@ -43,8 +43,43 @@
 }
 
 .navButtons li a {
+  position: relative;
   color: var(--white-opacity);
   text-decoration: none;
+  padding-bottom: 4px;
+  transition: color 200ms ease;
+}
+
+/* underline that grows in on hover and stays on the current page */
+.navButtons li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--yellow);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 250ms ease;
+}
+
+.navButtons li a:hover,
+.navButtons li a.active {
+  color: var(--white);
+}
+
+.navButtons li a:hover::after,
+.navButtons li a.active::after {
+  transform: scaleX(1);
+}
+
+.menuIcon {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0;
 }
 
 /* Mobile Styles */

@@ -1,5 +1,6 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState } from "react";
+import { NavLink } from "react-router-dom";
+import { motion } from "framer-motion";
 import styles from "./Navbar.module.css";
 import { FaBars, FaTimes } from "react-icons/fa";
 
@@ -19,29 +20,40 @@ const Navbar = () =>
           className={`${styles.navButtons} ${isMobileMenuOpen ? styles.mobileMenuActive : styles.mobileMenuInactive}`}
         >
           <li>
-            <Link to="/" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}>
+            <NavLink end to="/" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}
+              className={({ isActive }) => (isActive ? styles.active : undefined)}>
               Home
-            </Link>
+            </NavLink>
           </li>
           <li>
-            <Link to="/about" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}>
+            <NavLink end to="/about" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}
+              className={({ isActive }) => (isActive ? styles.active : undefined)}>
               About
-            </Link>
+            </NavLink>
           </li>
           <li>
-            <Link to="/resume" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}>
+            <NavLink end to="/resume" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}
+              className={({ isActive }) => (isActive ? styles.active : undefined)}>
               Resume
-            </Link>
+            </NavLink>
           </li>
           <li>
-            <Link to="/projects" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}>
+            <NavLink to="/projects" onClick={isMobileMenuOpen ? toggleMobileMenu : undefined}
+              className={({ isActive }) => (isActive ? styles.active : undefined)}>
               Projects
-            </Link>
+            </NavLink>
           </li>
         </ul>
-        <div className={styles.menuIcon} onClick={toggleMobileMenu}>
+        <motion.button
+          type="button"
+          className={styles.menuIcon}
+          onClick={toggleMobileMenu}
+          aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={isMobileMenuOpen}
+          whileTap={{ scale: 0.85, rotate: 90 }}
+        >
           {isMobileMenuOpen ? <FaTimes /> : <FaBars />}
-        </div>
+        </motion.button>
       </nav>
     </div>
   );

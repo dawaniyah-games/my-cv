@@ -1,12 +1,13 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import styles from "./TypingAnimation.module.css";
 
 const textArray = [
-    "Game Developer 🎮",
+    "Software Engineer @ EA SPORTS 🏈",
+    "Founder @ Dawaniyah Games 🎮",
+    "Game Developer 🕹️",
+    "WebGL & Data Visualization 📊",
     "AR/VR Specialist 🌐",
-    "Full-Stack Developer 📱",
-    "Proficient in Unity3D, C#,",
-    "JS, React, Mysql, MongoDB..."
+    "Unity3D, C#, JS, React..."
 ];
 
 const TypingAnimation = () =>
@@ -61,7 +62,7 @@ const TypingAnimation = () =>
     return (
         <div className={styles.codeTag}>
             <p className={styles.code}>{`<code>`} </p>
-            <p class={styles.text}>{text} <span className={styles.cursor}>|</span></p>
+            <p className={styles.text}>{text} <span className={styles.cursor}>|</span></p>
             <p className={styles.code}>{`</code>`}</p>
         </div>
     );

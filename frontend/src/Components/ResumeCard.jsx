@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
+import { motion } from "framer-motion";
 import SectionElement from "./SectionElement.jsx";
 import ResumeSection from "./ResumeSection.jsx";
 import workExperience from "../Data/WorkExperience.jsx";
@@ -85,10 +86,18 @@ const ResumeCard = () =>
                         <ResumeSection title="Skills" number="03">
                             <div className={styles.grid}>
                                 {skills.map((skill, index) => (
-                                    <div key={index} className={styles.item}>
+                                    <motion.div
+                                        key={index}
+                                        className={styles.item}
+                                        initial={{ opacity: 0, y: 20, scale: 0.8 }}
+                                        whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                                        viewport={{ once: true, amount: 0.4 }}
+                                        transition={{ type: "spring", stiffness: 220, damping: 16, delay: index * 0.05 }}
+                                        whileHover={{ y: -6, scale: 1.08 }}
+                                    >
                                         <img src={skill.icon} alt={skill.text} className={styles.skillIcon} />
                                         <p>{skill.text}</p>
-                                    </div>
+                                    </motion.div>
                                 ))}
                             </div>
                         </ResumeSection>
@@ -115,10 +124,18 @@ const ResumeCard = () =>
                         <ResumeSection title="Hobbies" number="05">
                             <div className={styles.gridHobbies}>
                                 {hobbiesArray.map((hobby, index) => (
-                                    <div key={index} className={styles.hobbyitem}>
+                                    <motion.div
+                                        key={index}
+                                        className={styles.hobbyitem}
+                                        initial={{ opacity: 0, y: 20 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, amount: 0.4 }}
+                                        transition={{ duration: 0.45, delay: index * 0.1 }}
+                                        whileHover={{ rotate: -6, scale: 1.08 }}
+                                    >
                                         <hobby.icon className={styles.skillIcon} />
                                         <p>{hobby.text}</p>
-                                    </div>
+                                    </motion.div>
                                 ))}
                             </div>
                         </ResumeSection>

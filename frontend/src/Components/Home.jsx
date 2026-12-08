@@ -1,36 +1,52 @@
-﻿import React, { useEffect } from "react";
 import styles from "./Home.module.css";
 import { Link as RouterLink } from "react-router-dom";
-// import curvedImageSrc from "../assets/HeroImage.jpg";
-import CodeBackground from "./CodeBackground.jsx";
+import { motion } from "framer-motion";
+import { FaArrowRight } from "react-icons/fa";
 import HeroImageSVG from "./HeroImageSVG.jsx";
+
+const container = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
+};
+
+const item = {
+  hidden: { opacity: 0, y: 30 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
+};
 
 const Hero = () =>
 {
   return (
     <section id="hero" className={styles.hero}>
-      <div className={styles.content}>
-        <h1 className={styles.name}>
+      <motion.div className={styles.content} variants={container} initial="hidden" animate="show">
+        <motion.h1 className={styles.name} variants={item}>
           Mohamed Moghazi
-        </h1>
-        <h1 className={styles.title}>
+        </motion.h1>
+        <motion.h1 className={styles.title} variants={item}>
           Software Engineer
-        </h1>
-                <p className={styles.description}>
-          Software Engineer with 14+ years of experience in game development, AR/VR, and interactive software. Specialized in Unity, C#, gameplay systems, and multiplayer experiences. Shipped titles at Chimera Entertainment and Freeletics, and currently working as a Freelance Software Engineer.
-        </p>
-        <div className={styles.LearnmoreBtnContainer}>
-          <RouterLink to="/resume" className={styles.LearnmoreBtn}>Learn more </RouterLink>
-          <p className={styles.LearnMoreBtnAfter}>arrow_forward</p>
-        </div>
-      </div>
+        </motion.h1>
+        <motion.p className={styles.description} variants={item}>
+          Software Engineer with 14+ years of experience in game development, web, AR/VR, and interactive software.
+          Specialized in Unity, C#, gameplay systems, and multiplayer experiences. Currently a Software Engineer at
+          EA SPORTS in Vancouver, and founder of Dawaniyah Games. Shipped work at Chimera Entertainment and Freeletics.
+        </motion.p>
+        <motion.div className={styles.LearnmoreBtnContainer} variants={item}>
+          <RouterLink to="/resume" className={styles.LearnmoreBtn}>
+            Learn more <FaArrowRight className={styles.arrow} aria-hidden="true" />
+          </RouterLink>
+        </motion.div>
+      </motion.div>
 
-      <HeroImageSVG />
-
-
+      <motion.div
+        className={styles.heroImageWrap}
+        initial={{ opacity: 0, scale: 0.92 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
+      >
+        <HeroImageSVG />
+      </motion.div>
     </section>
   );
 };
 
 export default Hero;
-
