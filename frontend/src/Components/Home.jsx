@@ -23,10 +23,10 @@ const Hero = () =>
           Mohamed Moghazi
         </motion.h1>
         <motion.h1 className={styles.title} variants={item}>
-          Software Engineer
+          Senior Game Engineer
         </motion.h1>
         <motion.p className={styles.description} variants={item}>
-          Software Engineer with 14+ years of experience in game development, web, AR/VR, and interactive software.
+          Senior Game Engineer with 14+ years of experience in game development, web, AR/VR, and interactive software.
           Specialized in Unity, C#, gameplay systems, and multiplayer experiences. Currently a Software Engineer at
           EA SPORTS in Vancouver, and founder of Dawaniyah Games. Shipped work at Chimera Entertainment and Freeletics.
         </motion.p>

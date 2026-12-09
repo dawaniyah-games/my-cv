@@ -49,7 +49,7 @@ const Resume_01 = () =>
       <div className="right-section">
         <header className="cv-header">
           <h1>Mohamed Moghazi</h1>
-          <h2>Senior Unity Developer | Game Development Expert</h2>
+          <h2>Senior Game Engineer | Game Development Expert</h2>
           <p>Köln/Bonn, Germany</p>
           <p>Email: eng.moghazy@gmail.com | Phone: +49 (0) 15229018095</p>
           <p>

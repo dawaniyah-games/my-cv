@@ -10,7 +10,7 @@ Welcome to my CV repository. This repository contains my professional experience
 
 ## About Me
 
-I am a **Software Engineer** at **Electronic Arts (EA SPORTS)** in Vancouver and the founder of **[Dawaniyah Games](https://www.dawaniyahgames.com)**, with 14+ years of experience in game development, web, and AR/VR. I have proven expertise in **Unity3D**, **C#**, WebGL, and polished front-end features, and have contributed to projects such as **EASports.com**, **XCOM Legends**, and **STÆDIUM**.
+I am a **Senior Game Engineer**, most recently with **Electronic Arts (EA SPORTS)** in Vancouver, and the founder of **[Dawaniyah Games](https://www.dawaniyahgames.com)**, with 14+ years of experience in game development, web, and AR/VR. I have proven expertise in **Unity3D**, **C#**, WebGL, and polished front-end features, and have contributed to projects such as **EASports.com**, **XCOM Legends**, and **STÆDIUM**.
 
 ## Contact Information
 
@@ -22,7 +22,7 @@ I am a **Software Engineer** at **Electronic Arts (EA SPORTS)** in Vancouver and
 
 ## Professional Summary
 
-Experienced **Software Engineer** with 14+ years in **Game Development**, **Web**, and **AR/VR**. Proven expertise in **Unity3D**, **C#**, and creating polished front-end features. Contributed successfully to projects like **XCOM Legends** and **STÆDIUM**. A strong collaborator with backend teams and an advocate for optimized workflows.
+Experienced **Senior Game Engineer** with 14+ years in **Game Development**, **Web**, and **AR/VR**. Proven expertise in **Unity3D**, **C#**, and creating polished front-end features. Contributed successfully to projects like **XCOM Legends** and **STÆDIUM**. A strong collaborator with backend teams and an advocate for optimized workflows.
 
 ## Skills
 
