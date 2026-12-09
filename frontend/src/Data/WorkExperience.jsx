@@ -7,7 +7,7 @@ const workExperience = [
         location: "Vancouver - Contract",
         details: [
             <>Software Engineer on the EA SPORTS team, working on the <a href="https://www.ea.com/ea-sports" target="_blank" rel="noopener noreferrer">EASports.com</a> web platform.</>,
-            "Built data visualizations for EA SPORTS data, including Tricap and live sports stats.",
+            "Built data visualizations for EA SPORTS data, including TRACAB tracking data and live sports stats.",
             "Developed gamification features for WebGL and the web platform.",
         ],
     },

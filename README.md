@@ -36,7 +36,7 @@ Experienced **Software Engineer** with 14+ years in **Game Development**, **Web*
 ### Software Engineer, Electronic Arts (EA SPORTS)
 **Vancouver, Canada | Aug 2026 - Present (Contract)**
 - Work on the **EASports.com** web platform.
-- Built data visualizations for EA SPORTS data, including Tricap and live sports stats.
+- Built data visualizations for EA SPORTS data, including TRACAB tracking data and live sports stats.
 - Developed gamification features for WebGL and the web platform.
 
 ### Founder, [Dawaniyah Games](https://www.dawaniyahgames.com)
