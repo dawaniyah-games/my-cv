@@ -2,8 +2,10 @@ import { useState, useEffect } from "react";
 import styles from "./TypingAnimation.module.css";
 
 const textArray = [
-    "Software Engineer @ EA SPORTS 🏈",
+    "Software Engineer @ EA Ventures ⚽",
     "Founder @ Dawaniyah Games 🎮",
+    "Full-Stack Engineer 💻",
+    "Agentic AI Pipelines 🤖",
     "Game Developer 🕹️",
     "WebGL & Data Visualization 📊",
     "AR/VR Specialist 🌐",

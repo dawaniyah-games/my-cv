@@ -30,7 +30,7 @@ const ProfileCard = () =>
                                 <span className={styles.label}>EMAIL:</span>{" "}
                                 <a href="mailto:Eng.moghazy@gmail.com" className={styles.link}>Eng.moghazy@gmail.com</a>
                             </p>
-                            <p><span className={styles.label}>PHONE:</span> +49 (0) 15229018095</p>
+                            <p><span className={styles.label}>PHONE:</span> +1 604 803 6135</p>
                         </div>
                         <div className={styles.socialLinks}>
                             <a href="https://www.linkedin.com/in/mohamed-moghazi-9a729554/" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>

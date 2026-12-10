@@ -3,12 +3,11 @@ import React from 'react';
 const workExperience = [
     {
         year: "2026 - Present",
-        title: <><a href="https://www.ea.com/ea-sports" target="_blank" rel="noopener noreferrer">Electronic Arts</a> - Software Engineer</>,
+        title: <><a href="https://www.ea.com" target="_blank" rel="noopener noreferrer">Electronic Arts</a> (EA Ventures) - Software Engineer</>,
         location: "Vancouver - Contract",
         details: [
-            <>Software Engineer on the EA SPORTS team, working on the <a href="https://www.ea.com/ea-sports" target="_blank" rel="noopener noreferrer">EASports.com</a> web platform.</>,
-            "Built data visualizations for EA SPORTS data, including TRACAB tracking data and live sports stats.",
-            "Developed gamification features for WebGL and the web platform.",
+            <>Developed a live football match visualiser for the <a href="https://www.ea.com/ea-sports" target="_blank" rel="noopener noreferrer">EA SPORTS</a> website: a Unity WebGL player that recreates matches on a 3D pitch, event by event, from live sports data, in real time during a match and as a replay afterwards.</>,
+            "Moved the realtime layer to a new WebSocket and Protobuf platform, built the presentation for goals, substitutions, cards and kickoff, and made it hold up in real browsers with reliable load-failure detection, lower memory use and smooth playback.",
         ],
     },
     {
@@ -18,6 +17,11 @@ const workExperience = [
         details: [
             "Founded a game studio building mobile, PC and multiplayer games in Unity and C# for players in the Gulf region.",
             "Built a reusable Unity UI framework and publish a free tutorial series on it.",
+            "Backend: Node.js/Express, MongoDB, Firebase, Photon Fusion, Docker on AWS.",
+            "Agentic AI: AI agents (Claude Code, custom skills, MCP) that operate Unity, Blender and Figma.",
+            "AI 3D asset pipeline: Tripo models to game-ready meshes (retopology, UVs, baked colour, Unity export).",
+            "AI character pipeline: heads with eyes, blink and lashes, rigged and skinned for Unity mobile.",
+            "Automated content publishing for LinkedIn and YouTube Shorts.",
             <>Website: <a href="https://www.dawaniyahgames.com" target="_blank" rel="noopener noreferrer">dawaniyahgames.com</a></>,
         ],
     },

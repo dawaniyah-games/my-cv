@@ -18,7 +18,7 @@ const About = () =>
                 <span className={styles.icon}>work</span>
                 <h2 className={styles.title}>Professional Experience and Expertise</h2>
                 <p className={styles.body}>
-                    Over the past decade, I’ve built a rewarding career as a Unity3D developer, specializing in game development, augmented reality (AR), and virtual reality (VR). I’ve had the privilege of contributing to notable projects like XCOM Legends and STÆDIUM, and today I work on the EASports.com web platform at Electronic Arts, building data visualizations and gamification for WebGL and the web. I also founded Dawaniyah Games, a studio making games for players in the Gulf region.
+                    Over the past decade, I’ve built a rewarding career as a Unity3D developer, specializing in game development, augmented reality (AR), and virtual reality (VR). I’ve had the privilege of contributing to notable projects like XCOM Legends and STÆDIUM, and most recently at Electronic Arts (EA Ventures) I developed a live 3D football match visualiser in Unity WebGL for the EA SPORTS website. I also founded Dawaniyah Games, a studio making games for players in the Gulf region, where I build backend services in Node.js, MongoDB and Firebase and agentic AI pipelines that drive Unity, Blender and Figma.
                 </p>
                 <div className={styles.line}></div>
             </Reveal>
